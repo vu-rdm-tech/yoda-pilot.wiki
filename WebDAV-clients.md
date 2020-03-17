@@ -1,13 +1,13 @@
 Webdav clients
 
 
-Name | URL | OS | Windows drive | License | Tried | Issues | Remarks
---- | --- | --- | --- | --- | --- | --- | ---
-Webdrive | https://webdrive.com/ | Windows | Yes | Commercial (VU campus license) | Issues with caching | Preferred solution connecting VU G and H drives (via sftp)
-Expandrive | https://www.expandrive.com/ | Mac/Windows | Yes | Commercial (VU campus license) | Yes | Error viewing Folder with >50.000 Files | Seems unusable
-RaiDrive | https://www.raidrive.com/ | OS | Windows drive | License | Tried | Issues | Remarks
-WinSCP | https://winscp.net/ | OS | Windows drive | License | Tried | Issues | Remarks
-YodaDrive | https://github.com/UtrechtUniversity/YodaDrive | OS | Windows drive | License | Tried | Issues | Remarks
-CyberDuck | URL | OS | Windows drive | License | Tried | Issues | Remarks
-MountainDuck | URL | OS | Windows drive | License | Tried | Issues | Remarks
+Name | OS | drive | License | Tried | Issues | Remarks
+--- | --- | --- | --- | --- | --- | ---
+[Webdrive](https://webdrive.com/) | Windows | Yes | Commercial (VU campus license) | Issues with caching | Preferred solution connecting VU G and H drives (via sftp)
+[Expandrive](https://www.expandrive.com/) | Mac/Windows | Yes | Commercial (VU campus license) | Yes | Error viewing Folder with >50.000 Files | Seems unusable
+[RaiDrive](https://www.raidrive.com/) | Windows | Yes | Free (with some restrictions) | Yes | None | Used by by Yoda archaeology usecase
+[WinSCP](https://winscp.net/) | Windows | No | Free | Yes | None| -
+[YodaDrive](https://github.com/UtrechtUniversity/YodaDrive) | Windows | Yes | Free | Yes | Support | Based on KS2.Drive and WinFSP
+[CyberDuck](https://cyberduck.io/) | Windows / Mac / Linux | No | Free (Nagware) | Yes | None | -
+[MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial | ? | ? | Drive mount extension for CyberDuck
 
