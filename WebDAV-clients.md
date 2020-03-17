@@ -8,6 +8,6 @@ Name | OS | drive | License | Tried | Issues | Remarks
 [RaiDrive](https://www.raidrive.com/) | Windows | Yes | Free (with some restrictions) | Yes | None | Used by by Yoda archaeology usecase
 [WinSCP](https://winscp.net/) | Windows | No | Free | Yes | None| -
 [YodaDrive](https://github.com/UtrechtUniversity/YodaDrive) | Windows | Yes | Free | Yes | Support | Based on KS2.Drive and WinFSP
-[CyberDuck](https://cyberduck.io/) | Windows / Mac / Linux | No | Free (Nagware) | Yes | None | -
+[CyberDuck](https://cyberduck.io/) | Windows / Mac / Linux | No | Free (Nagware) | Yes | None | Also able to mount iRODS directly!
 [MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial | ? | ? | Drive mount extension for CyberDuck
 
