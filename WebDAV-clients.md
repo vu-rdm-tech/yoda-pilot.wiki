@@ -3,7 +3,7 @@ Webdav clients
 
 Name | OS | drive | License | Issues | Remarks
 --- | --- | --- | --- | --- | ---
-Windows explorer | Windows | Yes | Max filesize 50MB, max 1000 files per folder | Not usable for most projects
+Windows explorer | Windows | Yes | Builtin | Max filesize 50MB, max 1000 files per folder | Not usable for most projects
 OSX finder | Mac | Yes | Builtin | Performance issues transferring large number of files to Yoda | Utrecht does not recognize these performance issues!?
 [Webdrive](https://webdrive.com/) | Windows | Yes | Commercial (VU campus license) | Issues with caching | Preferred solution connecting VU G and H drives (via sftp)
 [Expandrive](https://www.expandrive.com/) | Mac / Windows | Yes | Commercial (VU campus license) | Error viewing Folder with >50.000 Files | Only offered for Mac
