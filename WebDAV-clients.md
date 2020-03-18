@@ -13,5 +13,5 @@ OSX finder | Mac | Yes | Builtin | Performance issues transferring large number 
 [CyberDuck](https://cyberduck.io/) | Windows / Mac | No | Free (Nagware) | None | Also able to mount iRODS directly!
 [MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial | ? | Drive mount extension for CyberDuck
 [NetDrive](https://www.netdrive.net/) | Windows / Mac | Yes | Commercial | ? | Utrecht had positive experiences, but they prefer a free solution
-[FileZilla] | Windows / Mac / Linux | No | Free | ? | -
+[FileZilla](https://filezilla-project.org/) | Windows / Mac / Linux | No | Free | ? | -
 
