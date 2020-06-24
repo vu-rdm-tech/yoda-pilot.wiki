@@ -11,7 +11,7 @@ OSX finder | Mac | Yes | Builtin | Performance issues transferring large number 
 [WinSCP](https://winscp.net/) | Windows | No | Free | None| -
 [YodaDrive](https://github.com/UtrechtUniversity/YodaDrive) | Windows | Yes | Free | No  support | Based on KS2.Drive and WinFSP
 [CyberDuck](https://cyberduck.io/) | Windows / Mac | No | Free (Nagware) | None | Also able to mount iRODS directly!
-[MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial | ? | Drive mount extension for CyberDuck
+[MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial (expensive!) | ? | Drive mount extension for CyberDuck
 [NetDrive](https://www.netdrive.net/) | Windows / Mac | Yes | Commercial | ? | Utrecht had positive experiences, but they prefer a free solution
 [FileZilla](https://filezilla-project.org/) | Windows / Mac / Linux | No | Free | ? | -
 
