@@ -9,7 +9,7 @@ OSX finder | Mac | Yes | Builtin | Performance issues transferring large number 
 [Expandrive](https://www.expandrive.com/) | Mac / Windows | Yes | Commercial (VU campus license) | Error viewing Folder with >50.000 Files on Windows | Only offered for Mac
 [RaiDrive](https://www.raidrive.com/) | Windows | Yes | Free (with some restrictions) | ? | Used by Yoda archaeology usecase. Recommended by Maastricht for their iRODS users, some concerns about support and possibility of Spyware.
 [WinSCP](https://winscp.net/) | Windows | No | Free | None| -
-[YodaDrive](https://github.com/UtrechtUniversity/YodaDrive) | Windows | Yes | Free | No  support | Based on KS2.Drive and WinFSP
+[YodaDrive](https://github.com/UtrechtUniversity/YodaDrive) | Windows | Yes | Free | No  support | Based on KS2.Drive and WinFSP. Maastricht is concerned about performance
 [CyberDuck](https://cyberduck.io/) | Windows / Mac | No | Free (Nagware) | None | Also able to mount iRODS directly!
 [MountainDuck](https://mountainduck.io/) | Windows / Mac | Yes | Commercial (expensive!) | ? | Drive mount extension for CyberDuck
 [NetDrive](https://www.netdrive.net/) | Windows / Mac | Yes | Commercial | ? | Utrecht had positive experiences, but they prefer a free solution
