@@ -1,3 +1,6 @@
+# Techinical docs
+https://utrechtuniversity.github.io/yoda/design/group-manager.html
+
 # Yoda (sub)categories in iRODS
 Are stored in the corresponding iRODS group. So for `/{rodsZone}/home/research-itvo`
 
