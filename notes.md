@@ -1,4 +1,4 @@
-# Yoda categories in iRODS
+# Yoda (sub)categories in iRODS
 Are stored in the corresponding iRODS group. So for `/{rodsZone}/home/research-itvo`
 
 ```
