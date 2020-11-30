@@ -100,7 +100,7 @@ rods#tempZone
 So in principle datamanager-itvo will always keep read access.
 
 ## Moving/renaming categories
-Move `research-accept` from category itvo (see above) to surf in webui.
+Move `research-accept` from category _itvo_ (see above) to _surf_ in webui.
 
 ```
 peter@PC051819:/mnt/c/Users/peter$ ils -A /tempZone/home/research-accept
