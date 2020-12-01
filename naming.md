@@ -3,7 +3,7 @@ Yoda Category | Yoda Subcategory | Yoda Group | Remarks
 clue | data | datamanager-clue | Onno Huber(?)
 clue | archaeology | research-clue-barcin_hoyuk | FGW
 clue | archaeology | research-clue-seslr | FGW
---- | --- | --- | ---
+  |   |   |  
 network_institute | data | datamanager-network_institute | Onno Huber(?)
 network_institute | language | research-network_institute-pieks_project | FGW
 --- | --- | --- | ---
