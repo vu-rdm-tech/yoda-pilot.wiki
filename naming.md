@@ -8,8 +8,8 @@ network_institute | data | datamanager-network_institute | Onno Huber(?)
 network_institute | language | research-network_institute-hybrid_intelligence | FGW
 ... | ... | ... | ...
 spatial_economics | data | datamanager-spatial_economics | {datamanager SBE, datasteward spatial economics}
-spatial_economics | land_use | research-land_use-project1 | SBE
-spatial_economics | transport | research-land_use-umo | SBE
+spatial_economics | land_use | research-spatial_economics-project1 | SBE
+spatial_economics | transport | research-spatial_economics-umo | SBE
 ... | ... | ... | ...
 econometrics_and_data_science | data | datamanager-econometrics_and_data_science | {datamanager SBE}
 econometrics_and_data_science | sub | research-econometrics_and_data_science-project1 | SBE
