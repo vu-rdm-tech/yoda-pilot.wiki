@@ -1,5 +1,5 @@
 Yoda Category | Yoda Subcategory | Yoda Group | Remarks
---- | --- | --- 
+--- | --- | --- | ---
 clue | archaeology | research-clue-barcin_hoyuk | FGW
 clue | archaeology | research-clue-seslr | FGW
 network_institute | language | research-network_institute-pieks_project | FGW
