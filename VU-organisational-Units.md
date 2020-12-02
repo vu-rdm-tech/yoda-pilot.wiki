@@ -1,6 +1,6 @@
-# VU organisational Units
+## Exported with the Pure API.
 
-Exported with the Pure API. See https://github.com/vu-rdm-tech/api-scripts/tree/master/pure
+See https://github.com/vu-rdm-tech/api-scripts/tree/master/pure
 
 ```
 Vrije Universiteit Amsterdam (University)
