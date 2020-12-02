@@ -279,7 +279,6 @@ See https://github.com/vu-rdm-tech/api-scripts/tree/master/pure
 ### Excluding research programmes and subdepartments
 ```
  Vrije Universiteit Amsterdam
-	 VU Faculty Research
 	 VU Research Institutes
 		 AIMMS
 		 A-LAB
