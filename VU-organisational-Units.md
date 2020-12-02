@@ -1,4 +1,4 @@
-## Exported with the Pure API.
+## Exported using the Pure API.
 
 See https://github.com/vu-rdm-tech/api-scripts/tree/master/pure
 
