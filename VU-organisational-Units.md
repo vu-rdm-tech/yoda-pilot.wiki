@@ -1,7 +1,8 @@
 # VU organisational Units
 
 Exported with the Pure API. See https://github.com/vu-rdm-tech/api-scripts/tree/master/pure
- Vrije Universiteit Amsterdam (University)
+ 
+Vrije Universiteit Amsterdam (University)
 >  VU Faculty Research (Hierarchy)
 > >  Research Programmes - Theology (Research Programme)
 > > >  Connecting Religious Identities and Diversities (Research Programme)
